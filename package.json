@@ -24,13 +24,13 @@
     "contributors": [
         "9WiSHao <825763548@qq.com>"
     ],
-    "homepage": "https://github.com/9WiSHao/sb6657-bot#readme",
+    "homepage": "https://github.com/sb6657-cn/sb6657-bot#readme",
     "repository": {
         "type": "git",
-        "url": "https://github.com/9WiSHao/sb6657-bot.git"
+        "url": "https://github.com/sb6657-cn/sb6657-bot.git"
     },
     "bugs": {
-        "url": "https://github.com/9WiSHao/sb6657-bot/issues"
+        "url": "https://github.com/sb6657-cn/sb6657-bot/issues"
     },
     "license": "Apache-2.0",
     "packageManager": "pnpm@10.22.0",
