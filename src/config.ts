@@ -1,5 +1,5 @@
 import { Schema } from 'koishi';
-import type { SearchConfig, RandomConfig, HotMemesConfig, RouletteConfig, SleepConfig, RepeatMuteConfig, SpamMuteConfig, VoteMuteConfig, ConfigType } from './types/config';
+import type { SearchConfig, RandomConfig, HotMemesConfig, SiteUpdateConfig, RouletteConfig, SleepConfig, RepeatMuteConfig, SpamMuteConfig, VoteMuteConfig, ConfigType } from './types/config';
 
 // 子配置 Schema —— 每个指令一个面板分组
 const SearchConfig: Schema<SearchConfig> = Schema.object({
@@ -25,6 +25,11 @@ const HotMemesConfig: Schema<HotMemesConfig> = Schema.object({
     enabled: Schema.boolean().default(false).description('是否启用本指令'),
     minInterval: Schema.number().default(1000).description('指令触发的冷却时间 (毫秒)'),
 }).description('🔥 热门烂梗 指令');
+
+const SiteUpdateConfig: Schema<SiteUpdateConfig> = Schema.object({
+    enabled: Schema.boolean().default(false).description('是否启用网站构建通知。需启用 Koishi 数据库，每 10 分钟检查一次。首次收到完整数据时只记录版本，缺少版本号或更新日志时会发出提醒。'),
+    guilds: Schema.array(Schema.string()).default([]).role('table').description('接收通知的 QQ 群号，每行一个纯数字群号。留空时不检查、不推送。'),
+}).description('📢 网站构建通知');
 
 // 🔫 开枪 —— 基础字段 + 模式互斥字段
 const RouletteConfig: Schema<RouletteConfig> = Schema.intersect([
@@ -180,6 +185,7 @@ export const Config: Schema<ConfigType> = Schema.object({
     search: SearchConfig,
     random: RandomConfig,
     hotMemes: HotMemesConfig,
+    siteUpdate: SiteUpdateConfig,
     roulette: RouletteConfig,
     sleep: SleepConfig,
     repeatMute: RepeatMuteConfig,

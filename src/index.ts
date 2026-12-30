@@ -10,6 +10,7 @@ import { useSleepCommand } from './commands/sleep';
 import { useRepeatMuteCommand } from './commands/repeatMute';
 import { useSpamMuteCommand } from './commands/spamMute';
 import { useVoteMuteCommand } from './commands/voteMute';
+import { useSiteUpdate } from './siteUpdate';
 
 export const name = 'sb6657-bot';
 export { Config };
@@ -34,6 +35,8 @@ export function apply(ctx: Context, config: ConfigType) {
     useSpamMuteCommand(ctx, config);
     // 投票禁言命令
     useVoteMuteCommand(ctx, config);
+    // 定时推送网站构建通知
+    useSiteUpdate(ctx, config.siteUpdate);
     // TODO 投稿命令
 
     // TODO 布雷德十五勇士命令

@@ -45,8 +45,8 @@
     },
     "koishi": {
         "description": {
-            "zh": "sb6657.cn官方koishi插件，提供搜烂梗、随机烂梗、热门烂梗、俄罗斯轮盘赌、睡觉禁言、复读禁言、刷屏禁言、投票禁言等 QQ 群功能。",
-            "en": "An official Koishi QQ group plugin for sb6657.cn memes, random meme search, roulette mute, sleep mute, repeat mute, spam mute, and vote mute."
+            "zh": "sb6657.cn官方koishi插件，提供搜烂梗、随机烂梗、热门烂梗、网站构建通知、俄罗斯轮盘赌、睡觉禁言、复读禁言、刷屏禁言、投票禁言等 QQ 群功能。",
+            "en": "An official Koishi QQ group plugin for sb6657.cn memes, website update notifications, random meme search, roulette mute, sleep mute, repeat mute, spam mute, and vote mute."
         }
     }
 }

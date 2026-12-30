@@ -18,6 +18,12 @@ export interface HotMemesConfig {
     minInterval: number;
 }
 
+/** 📢 网站构建通知 */
+export interface SiteUpdateConfig {
+    enabled: boolean;
+    guilds: string[];
+}
+
 /** 🔫 开枪 指令 —— 两种模式互斥 */
 export type RouletteMode =
     | {
@@ -102,6 +108,7 @@ export interface ConfigType {
     search: SearchConfig;
     random: RandomConfig;
     hotMemes: HotMemesConfig;
+    siteUpdate: SiteUpdateConfig;
     roulette: RouletteConfig;
     sleep: SleepConfig;
     repeatMute: RepeatMuteConfig;

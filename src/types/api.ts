@@ -1,3 +1,9 @@
+/** 网站构建时生成的 version.json */
+export interface SiteUpdate {
+    version?: string;
+    updates?: string[];
+}
+
 /** 烂梗搜索相关类型 */
 // 0: 按id排序, 1: 按复制次数排序
 export enum SortType {
